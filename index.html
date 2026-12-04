@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Budget Planner</title>
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="apple-touch-icon"
+href="icons/apple-touch-icon.png">
+
+<link rel="icon"
+type="image/png"
+sizes="192x192"
+href="icons/icon-192.png">
+
+<meta name="theme-color"
+content="#16a34a">
+
+<meta
+name="apple-mobile-web-app-capable"
+content="yes">
+
+<meta
+name="apple-mobile-web-app-title"
+content="Budget Planner">
+
+<link rel="stylesheet"
+href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>💰 Budget Planner</h1>
+</header>
+
+<div class="container">
+
+  <div class="card" id="installCard">
+    <h2>Install on iPhone</h2>
+
+    <ol>
+      <li>Open this page in Safari.</li>
+      <li>Tap the Share button.</li>
+      <li>Select <strong>Add to Home Screen</strong>.</li>
+      <li>Tap Add.</li>
+    </ol>
+
+    <button
+    id="hideInstallGuide"
+    class="primary">
+    Got It
+    </button>
+  </div>
+
+  <div class="card">
+
+    <h2>Paychecks</h2>
+
+    <input
+    id="check7"
+    type="number"
+    placeholder="7th Paycheck">
+
+    <input
+    id="check21"
+    type="number"
+    placeholder="21st Paycheck">
+
+  </div>
+
+  <div class="card">
+
+    <h2>Add Bill</h2>
+
+    <input
+    id="name"
+    placeholder="Bill Name">
+
+    <input
+    id="amount"
+    type="number"
+    placeholder="Amount">
+
+    <input
+    id="dueDay"
+    type="number"
+    min="1"
+    max="31"
+    placeholder="Due Day">
+
+    <select id="paycheck">
+      <option value="7">7th Paycheck</option>
+      <option value="21">21st Paycheck</option>
+    </select>
+
+    <label>
+      <input id="recurring" type="checkbox">
+      Monthly Recurring
+    </label>
+
+    <button
+    class="primary"
+    onclick="addBill()">
+    Add Bill
+    </button>
+
+  </div>
+
+  <div class="card">
+    <h2>Money Left</h2>
+
+    <p>
+      7th Check:
+      <span id="remaining7">$0.00</span>
+    </p>
+
+    <p>
+      21st Check:
+      <span id="remaining21">$0.00</span>
+    </p>
+
+  </div>
+
+  <div class="card">
+    <h2>Bills</h2>
+
+    <div id="billList"></div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

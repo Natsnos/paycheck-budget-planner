@@ -1,0 +1,65 @@
+body{
+ font-family:-apple-system,sans-serif;
+ margin:0;
+ background:#f3f4f6;
+}
+
+header{
+ background:#16a34a;
+ color:white;
+ text-align:center;
+ padding:20px;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:12px;
+}
+
+.card{
+ background:white;
+ margin-bottom:16px;
+ padding:16px;
+ border-radius:12px;
+ box-shadow:
+ 0 2px 6px rgba(0,0,0,.1);
+}
+
+input,
+select,
+button{
+ width:100%;
+ margin:6px 0;
+ padding:12px;
+ border-radius:8px;
+ border:1px solid #ddd;
+ box-sizing:border-box;
+}
+
+.primary{
+ background:#16a34a;
+ color:white;
+ border:none;
+}
+
+.danger{
+ background:#dc2626;
+ color:white;
+ border:none;
+ width:auto;
+}
+
+.bill{
+ display:flex;
+ gap:10px;
+ align-items:center;
+ padding:10px;
+ border-bottom:1px solid #eee;
+ flex-wrap:wrap;
+}
+
+.paid{
+ text-decoration:line-through;
+ color:gray;
+}
